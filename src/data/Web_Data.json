@@ -1,0 +1,212 @@
+{
+
+  "Player": [
+    {
+      "username": "mystic_mage",
+      "email": "mage@example.com",
+      "display_name": "Arcane Master",
+      "level": 22,
+      "experience_points": 5670,
+      "status": "active",
+      "last_login": "2024-01-19T14:22:00Z",
+      "achievements": [
+        "Spell Weaver",
+        "Ancient Knowledge",
+        "Dragon Slayer",
+        "Guild Leader",
+        "Master Crafter"
+      ],
+      "avatar_url": "https://images.unsplash.com/photo-1494790108755-2616b34ad82c?w=100&h=100&fit=crop&crop=face",
+      "id": "688cc3b8db3202cde1973876",
+      "created_date": "2025-08-01T13:40:08.432000",
+      "updated_date": "2025-08-01T13:40:08.432000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    },
+    {
+      "username": "cyberpunk_sam",
+      "email": "sam@example.com",
+      "display_name": "Samurai Sam",
+      "level": 15,
+      "experience_points": 3450,
+      "status": "active",
+      "last_login": "2024-01-20T18:30:00Z",
+      "achievements": [
+        "First Steps",
+        "Neon Explorer",
+        "Data Courier",
+        "Street Smart"
+      ],
+      "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=100&fit=crop&crop=face",
+      "id": "688cc3b8db3202cde1973875",
+      "created_date": "2025-08-01T13:40:08.432000",
+      "updated_date": "2025-08-01T13:40:08.432000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    },
+    {
+      "username": "pixel_artist",
+      "email": "artist@example.com",
+      "display_name": "Creative Soul",
+      "level": 8,
+      "experience_points": 1250,
+      "status": "active",
+      "last_login": "2024-01-18T10:15:00Z",
+      "achievements": [
+        "First Login",
+        "Explorer"
+      ],
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",
+      "id": "688cc3b8db3202cde1973877",
+      "created_date": "2025-08-01T13:40:08.432000",
+      "updated_date": "2025-08-01T13:40:08.432000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    },
+    {
+      "username": "retro_gamer",
+      "email": "retro@example.com",
+      "display_name": "8-Bit Hero",
+      "level": 12,
+      "experience_points": 2890,
+      "status": "inactive",
+      "last_login": "2024-01-10T09:45:00Z",
+      "achievements": [
+        "Nostalgia",
+        "High Score",
+        "Completionist"
+      ],
+      "avatar_url": null,
+      "id": "688cc3b8db3202cde1973878",
+      "created_date": "2025-08-01T13:40:08.432000",
+      "updated_date": "2025-08-01T13:40:08.432000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    }
+  ],
+  "NewsPost": [
+    {
+      "title": "Meet the Team: Our Passionate Game Developers",
+      "content": "Behind every great indie game is a passionate team of creators. Today, we want to introduce you to the talented individuals bringing our games to life.\n\nOur team consists of experienced developers, artists, writers, and designers who share a common vision: creating immersive gaming experiences that tell meaningful stories. From our lead programmer who's been crafting game worlds for over a decade, to our newest artist who brings fresh perspectives to character design, every team member contributes something unique.\n\nWe believe that indie games have the power to push boundaries and explore themes that larger studios might shy away from. That's what drives us every day.",
+      "excerpt": "Get to know the passionate team of developers, artists, and designers creating our indie gaming experiences.",
+      "featured_image_url": null,
+      "category": "community",
+      "published": true,
+      "publish_date": "2024-01-10",
+      "tags": [
+        "team",
+        "developers",
+        "indie",
+        "community"
+      ],
+      "id": "688cc3b8db3202cde1973872",
+      "created_date": "2025-08-01T13:40:08.397000",
+      "updated_date": "2025-08-01T13:40:08.397000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    },
+    {
+      "title": "Upcoming Features: What's Next for Mystic Realms",
+      "content": "Mystic Realms continues to evolve based on your feedback! Here's what we're working on for the next major update:\n\n• **New Magical Disciplines**: Master the arts of Time Manipulation and Elemental Fusion\n• **Expanded World**: Three new regions to explore, each with unique cultures and challenges\n• **Guild System**: Form alliances with other players and tackle challenging raids together\n• **Enhanced Character Customization**: More options for creating your perfect magical avatar\n\nWe're also working on improving the spell-crafting system based on community feedback. The goal is to make magic feel more intuitive while maintaining the depth that RPG enthusiasts love.\n\nExpected release: March 2024",
+      "excerpt": "Exciting new features coming to Mystic Realms including new magical disciplines, expanded worlds, and guild systems.",
+      "featured_image_url": null,
+      "category": "update",
+      "published": true,
+      "publish_date": "2024-01-08",
+      "tags": [
+        "mystic-realms",
+        "features",
+        "magic",
+        "guilds"
+      ],
+      "id": "688cc3b8db3202cde1973873",
+      "created_date": "2025-08-01T13:40:08.397000",
+      "updated_date": "2025-08-01T13:40:08.397000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    },
+    {
+      "title": "Development Update: Neon Odyssey Alpha Testing Begins",
+      "content": "We're thrilled to announce that alpha testing for Neon Odyssey has officially begun! Our small group of dedicated testers are diving deep into the neon-soaked streets of Neo Tokyo 2087, helping us refine the gameplay mechanics and narrative choices that will define the final experience.\n\nThe feedback so far has been incredible. Players are particularly excited about the branching storylines and the way choices ripple through the game world. We've been working hard on optimizing the cyberpunk atmosphere, from the rain-slicked streets to the pulsing neon lights that bring the city to life.\n\nStay tuned for more updates as we move closer to our beta release!",
+      "excerpt": "Alpha testing begins for our cyberpunk adventure with incredible early feedback from our dedicated testing community.",
+      "featured_image_url": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=300&fit=crop",
+      "category": "development",
+      "published": true,
+      "publish_date": "2024-01-15",
+      "tags": [
+        "alpha",
+        "testing",
+        "cyberpunk",
+        "development"
+      ],
+      "id": "688cc3b8db3202cde1973871",
+      "created_date": "2025-08-01T13:40:08.397000",
+      "updated_date": "2025-08-01T13:40:08.397000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    }
+  ],
+  "Game":[
+    {
+      "title": "Neon Odyssey",
+      "description": "A cyberpunk adventure through a dystopian metropolis where choices shape reality.",
+      "long_description": "Immerse yourself in the neon-soaked streets of Neo Tokyo 2087. As a rogue data courier, navigate through corporate conspiracies, underground hacker collectives, and digital realms that blur the line between reality and virtuality. Every decision you make ripples through the interconnected web of this cyberpunk world.",
+      "status": "in_development",
+      "release_date": "2024-08-15",
+      "genre": "Cyberpunk Adventure",
+      "platform": [
+        "PC",
+        "Steam",
+        "PlayStation",
+        "Xbox"
+      ],
+      "hero_image_url": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=800&h=400&fit=crop",
+      "screenshots": [
+        "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop"
+      ],
+      "trailer_url": "https://youtube.com/watch?v=example",
+      "steam_url": null,
+      "price": 24.99,
+      "featured": true,
+      "id": "688cc3b8db3202cde197386e",
+      "created_date": "2025-08-01T13:40:08.349000",
+      "updated_date": "2025-08-01T13:40:08.349000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    },
+    {
+      "title": "Mystic Realms",
+      "description": "An enchanting fantasy RPG where magic and mystery collide in breathtaking worlds.",
+      "long_description": "Embark on an epic journey through mystical lands filled with ancient magic, mythical creatures, and forgotten legends. Master powerful spells, form alliances with magical beings, and uncover the secrets of the Mystic Realms in this immersive fantasy adventure.",
+      "status": "early_access",
+      "release_date": "2024-12-01",
+      "genre": "Fantasy RPG",
+      "platform": [
+        "PC",
+        "Mac",
+        "Steam"
+      ],
+      "hero_image_url": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=400&fit=crop",
+      "screenshots": [],
+      "trailer_url": null,
+      "steam_url": null,
+      "price": 19.99,
+      "featured": false,
+      "id": "688cc3b8db3202cde197386f",
+      "created_date": "2025-08-01T13:40:08.349000",
+      "updated_date": "2025-08-01T13:40:08.349000",
+      "created_by_id": "688cc243c25663a9853e71f3",
+      "created_by": "allentb72@gmail.com",
+      "is_sample": false
+    }
+  ]
+}
